@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hướng dẫn sử dụng SngTrans 2.0</title>
-<meta name="description" content="Hướng dẫn sử dụng SngTrans: cài đặt, thẻ dịch, phím tắt, ghi chú từ vựng, chặn app và cách xử lý lỗi thường gặp.">
+<meta name="description" content="Hướng dẫn sử dụng SngTrans: cài đặt, thẻ dịch, phím tắt, ghi chú từ vựng và cách xử lý lỗi thường gặp.">
 <style>
 :root{color-scheme:light dark;--bg:#f3f3f3;--card:#fff;--bd:#e3e3e3;--tx:#1b1b1b;--sub:#5f5f5f;--mu:#8a8a8a;--ac:#0f6cbd;--ach:#115ea3;--sel:#e6e6e6;--hov:#ebebeb;--fld:#fbfbfb;--fb:#d1d1d1;--info:#eaf3fc;--ib:#c4dcf2;--dg:#c42b1c;--dgb:#fde7e9}
 *{box-sizing:border-box}
@@ -111,7 +111,7 @@ main{padding:12px 14px 50px}.card{padding:18px}}
   <li>Mở app bất kỳ, <b>bôi đen một câu tiếng Anh</b>. Bản dịch tiếng Việt hiện ngay.</li>
 </ol>
 <ul>
-  <li>26 ngôn ngữ, tự nhận diện ngôn ngữ nguồn, tự đảo chiều Việt ↔ Anh.</li>
+  <li>76 ngôn ngữ, tự nhận diện ngôn ngữ nguồn, tự đảo chiều Việt ↔ Anh.</li>
   <li>Thẻ dịch có nghĩa, từ đồng nghĩa, ví dụ, nghe đọc câu gốc và bản dịch.</li>
   <li>Ghi chú từ vựng, xuất CSV mở bằng Excel.</li>
   <li>Không làm mất clipboard: chữ, ảnh, file, HTML, RTF được trả về như cũ.</li>
@@ -121,11 +121,7 @@ main{padding:12px 14px 50px}.card{padding:18px}}
 <section class="card" id="cai-dat">
 <h2>Cài đặt</h2>
 <p>SngTrans là <b>một file <code>.exe</code> duy nhất</b>, không cần trình cài đặt. Đặt ở thư mục nào cũng được. Cài đặt và ghi chú lưu riêng ở <code>%APPDATA%\SngTrans</code> nên đổi chỗ file không mất dữ liệu.</p>
-<div class="tbl"><table>
-<tr><th>File</th><th>Đặc điểm</th></tr>
-<tr><td><code>SngTrans.exe</code> (đầy đủ)</td><td>Khoảng 50–70 MB, tự chứa .NET, chạy được mọi nơi. <b>Nên dùng nếu không chắc.</b></td></tr>
-<tr><td><code>SngTrans-nhe.exe</code> (nhẹ)</td><td>Chỉ vài MB. Máy cần cài <b>.NET 10 Desktop Runtime</b> một lần.</td></tr>
-</table></div>
+<p>File chỉ <b>khoảng 1 MB</b>, tự chạy được trên Windows 10/11, <b>không cần cài .NET</b> hay thư viện nào khác.</p>
 <h3>Máy hiện cảnh báo khi mở app?</h3>
 <p>File chưa có chữ ký số nên trình duyệt và Windows có thể cảnh báo. Làm theo 3 bước:</p>
 <div class="imgs">
@@ -146,15 +142,16 @@ main{padding:12px 14px 50px}.card{padding:18px}}
     <p class="s">안녕하세요. 만나서 반갑습니다.</p>
     <p class="d">Xin chào. Rất vui được gặp bạn.</p>
     <div class="tl"><span>🔊</span><span>⧉</span></div>
-    <div class="f"><span>☐ Không dịch app này</span><span class="n">Ghi nhớ</span></div>
+    <div class="f"><span></span><span class="n">Ghi nhớ</span></div>
   </div>
   <figcaption>Hình 1. Thẻ dịch (minh hoạ)</figcaption>
 </figure>
 <ul>
-  <li><b>Hai viên ngôn ngữ</b> ở đầu thẻ: nguồn (mặc định <i>Tự động</i>) và đích. Bấm để đổi cho lần dịch này.</li>
-  <li><b>Đổi chiều dịch</b>, <b>Ghim</b> (giữ thẻ không tự đóng), <b>Đóng</b>.</li>
+  <li><b>Hai viên ngôn ngữ</b> ở hàng dưới cùng của thẻ: nguồn (mặc định <i>Tự động</i>) và đích. Bấm để đổi cho lần dịch này.</li>
+  <li><b>Đổi chiều dịch</b>, <b>Ghim</b> (giữ thẻ không tự đóng; đóng thẻ bằng <b>Esc</b> hoặc bấm ra ngoài).</li>
   <li>Từ hoặc cụm từ ngắn có thêm <i>Nghĩa</i>, <i>Từ đồng nghĩa</i>, <i>Ví dụ</i>. Đoạn dài chỉ hiện bản dịch cho nhanh.</li>
-  <li><b>Nghe câu gốc</b>, <b>Nghe bản dịch</b>, <b>Sao chép bản dịch</b>, <b>Ghi nhớ</b>, <b>Không dịch app này</b>.</li>
+  <li><b>Nghe câu gốc</b>, <b>Nghe bản dịch</b>, <b>Sao chép bản dịch</b>, <b>Ghi nhớ</b> (nút <b>+</b> màu xanh).</li>
+  <li><b>Nhấp đúp vào dòng câu gốc</b> ở đầu thẻ để sao chép câu gốc (chữ chuyển xanh lá một lúc để báo đã chép).</li>
   <li><b>Thử lại</b> hiện khi dịch lỗi (thường do mất mạng).</li>
 </ul>
 <p><kbd>Esc</kbd> hoặc bấm ra ngoài để đóng. Kéo vùng trống của thẻ để di chuyển.</p>
@@ -175,9 +172,11 @@ main{padding:12px 14px 50px}.card{padding:18px}}
 </table></div>
 
 <h3>Hộp Cài đặt</h3>
-<p>Thanh bên trái có 3 trang: <b>Cài đặt</b>, <b>Chặn app</b>, <b>Ghi chú</b>, và nút đỏ <b>Tắt app</b> ở đáy. Mọi thay đổi lưu ngay, không có nút “Lưu”. Trang <b>Cài đặt</b> gồm:</p>
+<p>Thanh bên trái có 3 trang: <b>Cài đặt</b>, <b>Ghi chú</b>, <b>Thông tin</b>, và mục <b>Hướng dẫn</b> (mở trang web này). Mọi thay đổi lưu ngay, không có nút “Lưu”. Trang <b>Cài đặt</b> gồm:</p>
 <div class="rows">
   <div class="row"><div class="t"><b>Ngôn ngữ</b><small>Tiếng mẹ đẻ và ngoại ngữ. Mặc định Tiếng Việt ↔ English.</small></div><span class="val">Việt ⇄ English</span></div>
+  <div class="row"><div class="t"><b>Giao diện thẻ dịch</b><small>Tối, Sáng, Tím hoặc Xanh đêm. Mặc định Tím.</small></div><span class="val">Tối · Sáng · Tím · Xanh</span></div>
+  <div class="row"><div class="t"><b>Ngôn ngữ</b><small>Ngôn ngữ của menu, cài đặt và thông báo.</small></div><span class="val">Tiếng Việt | English</span></div>
   <div class="row"><div class="t"><b>Tự dịch khi bôi đen</b><small>Bôi đen là hiện thẻ dịch. Tắt thì chỉ dịch khi bấm phím tắt.</small></div><span class="tg"></span></div>
   <div class="row"><div class="t"><b>Dịch bằng phím tắt</b><small>Dịch đoạn đang bôi đen · Backspace: mặc định</small></div><span class="key">Alt + 1</span></div>
   <div class="row"><div class="t"><b>Phím bật/tắt tự dịch</b><small>Bật/tắt tự dịch · Backspace: mặc định</small></div><span class="key">Alt + 2</span></div>
@@ -185,8 +184,9 @@ main{padding:12px 14px 50px}.card{padding:18px}}
   <div class="row"><div class="t"><b>Chỉ khi con trỏ là chữ I</b><small>Tránh dịch nhầm khi kéo thả file. Mặc định tắt.</small></div><span class="tg off"></span></div>
   <div class="row"><div class="t"><b>Chạy cùng Windows</b><small>Tự chạy ngầm khi bật máy. Mặc định bật ở lần chạy đầu.</small></div><span class="tg"></span></div>
 </div>
+<p><b>Giao diện thẻ dịch:</b> chọn màu thẻ, áp dụng từ lần hiện thẻ kế tiếp. Máy mới mặc định màu <b>Tím</b>; ai đã chọn màu khác thì app giữ nguyên lựa chọn đó.</p>
 <p><b>Đổi phím tắt:</b> bấm vào ô phím, nhấn tổ hợp mới (phải kèm <kbd>Ctrl</kbd> hoặc <kbd>Alt</kbd>), <kbd>Esc</kbd> để huỷ, <kbd>Backspace</kbd> để về mặc định.</p>
-<p><b>Chặn app:</b> danh sách app mà SngTrans không hiện thẻ khi bạn bôi đen trong đó. <b>Ghi chú:</b> nơi lưu các từ, câu đã bấm <i>Ghi nhớ</i>, có ô tìm kiếm, <i>Xuất CSV</i> và <i>Xoá hết</i>.</p>
+<p><b>Ghi chú:</b> nơi lưu các từ, câu đã bấm <i>Ghi nhớ</i>, có ô tìm kiếm, <i>Xuất CSV</i> và <i>Xoá hết</i>. <b>Thông tin:</b> tên và phiên bản app, email hỗ trợ (bấm biểu tượng sao chép để chép), liên kết mở trang hướng dẫn sử dụng và bản quyền.</p>
 </section>
 
 <section class="card" id="phim-tat">
@@ -205,8 +205,9 @@ main{padding:12px 14px 50px}.card{padding:18px}}
 
 <h3>Khởi động và kết thúc</h3>
 <ul>
-  <li><b>Khởi động:</b> bấm đúp <code>SngTrans.exe</code>. Nếu app đang chạy ngầm, bấm đúp lần nữa sẽ mở Cài đặt.</li>
-  <li><b>Kết thúc:</b> chuột phải biểu tượng khay → <b>Thoát</b>; hoặc nút đỏ <b>Tắt app</b> trong Cài đặt; hoặc <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>Q</kbd>; hoặc không cần mở app: bấm đúp <code>Tat-SngTrans.bat</code> / chạy <code>SngTrans.exe --quit</code>.</li>
+  <li><b>Khởi động:</b> bấm vào <code>SngTrans.exe</code> (hoặc shortcut) là hộp Cài đặt hiện ra ngay. Đóng hộp thì app vẫn chạy ngầm ở khay để dịch. Nếu app đang chạy ngầm, bấm mở lần nữa sẽ đưa Cài đặt lên trước. Khi Windows tự mở app lúc bật máy thì app chỉ chạy ngầm, không bật Cài đặt.</li>
+  <li><b>Lần đầu mở</b> (và sau mỗi lần cập nhật), app hiện một thẻ hướng dẫn nhanh về hai phím tắt <kbd>Alt</kbd>+<kbd>1</kbd> và <kbd>Alt</kbd>+<kbd>2</kbd>. Bấm <b>Tiếp tục</b> (hoặc <kbd>Enter</kbd>, <kbd>Esc</kbd>) để đóng, rồi Cài đặt sẽ mở ra.</li>
+  <li><b>Kết thúc:</b> chuột phải biểu tượng khay → <b>Thoát</b>; hoặc <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>Q</kbd>; hoặc không cần mở app: bấm đúp <code>Tat-SngTrans.bat</code> / chạy <code>SngTrans.exe --quit</code>.</li>
 </ul>
 
 <h3>Dịch một đoạn chữ</h3>
@@ -220,7 +221,7 @@ main{padding:12px 14px 50px}.card{padding:18px}}
 <p>Bấm <kbd>Alt</kbd>+<kbd>2</kbd>, hoặc menu khay → <b>Tự dịch</b>, hoặc gạt công tắc trong Cài đặt. Ba cách này luôn đồng bộ.</p>
 
 <h3>Chọn ngôn ngữ</h3>
-<p>Cài đặt → <b>Ngôn ngữ</b>. Có 26 ngôn ngữ: Tiếng Việt, English, 日本語, 한국어, 中文 (简体/繁體), Français, Deutsch, Español, Português, Italiano, Русский, ไทย, Bahasa Indonesia, العربية, हिन्दी, Türkçe, Nederlands, Polski, Українська, Svenska, Bahasa Melayu, Filipino, Ελληνικά, Čeština, עברית. Khi <b>Tự đảo chiều</b> bật, chữ tiếng Việt dịch sang ngoại ngữ và chữ ngoại ngữ dịch sang tiếng Việt.</p>
+<p>Cài đặt → <b>Ngôn ngữ</b>. Có 76 ngôn ngữ, 26 ngôn ngữ phổ biến nằm đầu danh sách: Tiếng Việt, English, 日本語, 한국어, 中文 (简体/繁體), Français, Deutsch, Español, Português, Italiano, Русский, ไทย, Bahasa Indonesia, العربية, हिन्दी, Türkçe, Nederlands, Polski, Українська, Svenska, Bahasa Melayu, Filipino, Ελληνικά, Čeština, עברית. Các ngôn ngữ còn lại (Română, Magyar, Dansk, Norsk, Suomi, Български, فارسی, اردو, বাংলা, தமிழ், తెలుగు, ខ្មែរ, ລາວ, မြန်မာ, Монгол, Қазақша, ქართული, Հայերեն, Kiswahili, አማርኛ, Esperanto, Latina...) tìm nhanh bằng ô tìm kiếm trong hộp chọn: gõ tên gốc hoặc tiếng Việt không dấu, ví dụ <i>na uy</i>, <i>ba tu</i>, <i>campuchia</i>, <i>hungary</i>. Khi <b>Tự đảo chiều</b> bật, chữ tiếng Việt dịch sang ngoại ngữ và chữ ngoại ngữ dịch sang tiếng Việt.</p>
 
 <h3>Nghe đọc</h3>
 <p>Bấm biểu tượng loa cạnh câu gốc hoặc bản dịch. Nếu không phát được qua mạng, app dùng giọng đọc có sẵn của Windows (offline). Máy cần cài giọng của ngôn ngữ đó: <i>Cài đặt Windows → Thời gian &amp; ngôn ngữ → Giọng nói</i>.</p>
@@ -231,9 +232,6 @@ main{padding:12px 14px 50px}.card{padding:18px}}
   <li>Xem lại ở menu khay → <b>Ghi chú</b>, dùng ô tìm kiếm để lọc.</li>
   <li>Bấm <b>Xuất CSV</b> để lưu <code>ghi_chu.csv</code> (chữ gốc, bản dịch), mở bằng Excel không lỗi tiếng Việt.</li>
 </ol>
-
-<h3>Chặn một app không cần dịch</h3>
-<p>Trên thẻ dịch, tick <b>Không dịch app này</b>. Muốn bật lại: Cài đặt → <b>Chặn app</b> → bỏ app khỏi danh sách.</p>
 
 <h3>Cập nhật phiên bản mới</h3>
 <p>App tự kiểm tra bản mới trên GitHub Releases (20 giây sau khi mở, rồi 6 giờ một lần). Có bản mới sẽ hiện hộp thông báo với nút <b>Cập nhật</b>: app tự tải, kiểm tra SHA256, thay file và mở lại. Kiểm tra ngay: menu khay → <b>Cập nhật</b>.</p>
@@ -246,7 +244,6 @@ main{padding:12px 14px 50px}.card{padding:18px}}
 <h3>Bôi đen mà không hiện thẻ</h3>
 <ul>
   <li>Kiểm tra <b>Tự dịch</b> đang bật (có ✓ ở menu khay). Thử <kbd>Alt</kbd>+<kbd>1</kbd>.</li>
-  <li>Kiểm tra app đó có nằm trong <b>Chặn app</b> không.</li>
   <li>Nếu bật <i>Chỉ khi con trỏ là chữ I</i>, app nào không dùng con trỏ chữ I sẽ không dịch được. Hãy tắt mục này.</li>
   <li>Cửa sổ dòng lệnh (cmd, PowerShell, Windows Terminal) bị bỏ qua có chủ ý vì <kbd>Ctrl</kbd>+<kbd>C</kbd> ở đó là lệnh ngắt chương trình.</li>
   <li>App đang chạy bằng <i>Run as administrator</i>: hãy chạy SngTrans bằng quyền admin tương ứng.</li>
