@@ -81,14 +81,14 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
   <div class="kpis">
     <div class="k main"><small>Tổng lượt tải</small><b id="kTotal">–</b><span id="kTotalSub">đang tải…</span></div>
     <div class="k"><small>Bản mới nhất</small><b id="kLatest">–</b><span id="kLatestSub">&nbsp;</span></div>
-    <div class="k"><small>Bản đầy đủ / Bản nhẹ</small><b id="kSplit">–</b><span>tổng mọi phiên bản</span></div>
+    <div class="k"><small>SngTrans.exe / SngTrans-nhe.exe</small><b id="kSplit">–</b><span>tổng mọi phiên bản</span></div>
     <div class="k" id="kAutoBox" hidden><small>Lượt app tự cập nhật</small><b id="kAuto">–</b><span>tính theo tệp .sha256</span></div>
   </div>
 
   <h2>Theo từng phiên bản</h2>
   <div class="tbl">
     <table>
-      <thead><tr><th>Phiên bản</th><th>Ngày phát hành</th><th class="n">Bản đầy đủ</th><th class="n">Bản nhẹ</th><th class="n">Tổng</th><th>Tỉ lệ</th></tr></thead>
+      <thead><tr><th>Phiên bản</th><th>Ngày phát hành</th><th class="n">SngTrans.exe</th><th class="n">SngTrans-nhe.exe</th><th class="n">Tổng</th><th>Tỉ lệ</th></tr></thead>
       <tbody id="rows"><tr><td colspan="6">Đang tải…</td></tr></tbody>
     </table>
   </div>
@@ -96,7 +96,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 
   <div class="note">
     Đây là <b>số lượt tải</b>, không phải số người. Lượt tải thử của bạn, một người tải lại nhiều lần và máy cũ tự cập nhật lên bản mới đều được tính.
-    Số liệu lấy trực tiếp từ GitHub Releases nên luôn là số mới nhất.
+    Từ bản Rust, <b>SngTrans.exe</b> và <b>SngTrans-nhe.exe</b> là cùng một file (giữ tên cũ để máy dùng bản C# cũ vẫn tự cập nhật được), nên cột thứ hai chủ yếu là lượt cập nhật của máy cũ.<br>Số liệu lấy trực tiếp từ GitHub Releases nên luôn là số mới nhất.
   </div>
 
   <details class="pw">
@@ -107,7 +107,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
       <button class="btn g" id="mkhash">Tạo mã</button>
     </div>
     <code id="hashout" hidden></code>
-    <div class="st" id="hashhint" hidden>Mở file <b>admin.html</b> bằng Notepad, tìm dòng <b>const PASS_HASH</b> rồi thay chuỗi trong dấu nháy bằng mã ở trên, lưu và úp lại.</div>
+    <div class="st" id="hashhint" hidden>Mở file <b>admin/index.html</b> bằng Notepad, tìm dòng <b>const PASS_HASH</b> rồi thay chuỗi trong dấu nháy bằng mã ở trên, lưu và úp lại.</div>
   </details>
 </div>
 
